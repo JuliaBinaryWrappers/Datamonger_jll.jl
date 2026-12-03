@@ -1,143 +1,143 @@
 [[Datamonger]]
 arch = "aarch64"
-git-tree-sha1 = "6d2a416cbcf6cf55cfd6dbef5a45fede3d70511b"
+git-tree-sha1 = "5a0ce7028b5ff9443cb5ab067a57d818dd0f6185"
 os = "macos"
 
     [[Datamonger.download]]
-    sha256 = "4c22551dd17d48ddee0c9f03a94e1f1aa3790fe3df07b0f536a51ea041b11094"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "b1d321f3ea60f48940f0cf192dfcc4aad9c233f60ddd2d869fe3e81aa1c92ebc"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.aarch64-apple-darwin.tar.gz"
 [[Datamonger]]
 arch = "aarch64"
-git-tree-sha1 = "1689adcc329a3a97153f79f9e660172aa1985d8e"
+git-tree-sha1 = "87ea322cbcbbb0151fe4f35167c3562830491e82"
 libc = "glibc"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "394dc41a05cd083ae2811f4d15148b731cd2a5fd95880abff7a9edf9f8ed7525"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "25854adb2542b6444391da71656af26f02050ff50c248a4e16c613ade9b3118b"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.aarch64-linux-gnu.tar.gz"
 [[Datamonger]]
 arch = "aarch64"
-git-tree-sha1 = "0f75db500757cea82948344bc32b59e37dcbb201"
+git-tree-sha1 = "08aa347652a1fb12c1e3634dd0154ee2cce371d4"
 libc = "musl"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "03fe206a6a575baf5874ecd0f9ae3f64905c15042386653c73537a21dcd0eeee"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.aarch64-linux-musl.tar.gz"
+    sha256 = "98c8c080d9d277f83240016e3aa9c1de3c8b81e67bafc54f237a6091a1f99106"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.aarch64-linux-musl.tar.gz"
 [[Datamonger]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "043b49d04b99508bf8aa4c63116c07ac7ddf4870"
+git-tree-sha1 = "52acc0d02adb908a1945a51d2089a5c0d222953e"
 libc = "glibc"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "689608f356440099f5110db72e71cdcfa78b5bcba82248a30fefd189f11a8852"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "a9451a7454aeea2037f33282807b78d314de2f54a7aadb6318b3d64f82287ded"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.armv6l-linux-gnueabihf.tar.gz"
 [[Datamonger]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "095e9cac08ef01c9d71fb4d0401f5527db82a021"
+git-tree-sha1 = "2a0af799e39c4ddeeb944880f0b8e7d5784211b1"
 libc = "musl"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "621df876629dc8ff3a9326dfa6b80a16d135d9ed83f7e825baa1b7128a1dcd8a"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "ce1d373713e3d759fd2d83da65d0f62f9abf01ba38f6e9f801c98b31570bcdc0"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.armv6l-linux-musleabihf.tar.gz"
 [[Datamonger]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f3b79090f843548bfaa49066ca8382838875107f"
+git-tree-sha1 = "52c94437a9c1cb7e96e736fe8e858a10b0e8f579"
 libc = "glibc"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "45514ab9d829be2d8f48254aa774ed394e259c29fdf59d2faba4947d6009b1f3"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "d3d1bae33cff8f4aa75bee2c64068cf1f526c31753a783f27299b0c307d776a6"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.armv7l-linux-gnueabihf.tar.gz"
 [[Datamonger]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "5dc59f0d97771c2d2f1db5cb713b2bd6b193132f"
+git-tree-sha1 = "c3dd25644325bfcfa48d033bc39050ed7150983d"
 libc = "musl"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "56125d37393bbb5d80f135bf5fda0228a6618d10b484a02e55660936be53fcc8"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ab05f25b141a669b473586bc8956791b9468d540481399420aa0063ac23e631c"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.armv7l-linux-musleabihf.tar.gz"
 [[Datamonger]]
 arch = "i686"
-git-tree-sha1 = "a6b2ea6c63dbf5672043bf28ae7ea938e809fb01"
+git-tree-sha1 = "5f23aae9a67a43b57108150c81ecfeb5c0abadb6"
 libc = "glibc"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "d747570a98100687ef4c9d4f0fd84572dbe152283bc4f0f4657333b8c875011e"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.i686-linux-gnu.tar.gz"
+    sha256 = "4dc86806cb0967b4eba45472a45e67c67a087ba54b19d0f14ca898d10645237c"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.i686-linux-gnu.tar.gz"
 [[Datamonger]]
 arch = "i686"
-git-tree-sha1 = "05e73b4001ccde537c38284468c39eb056ba3a2a"
+git-tree-sha1 = "bbd7ddffb39ef4c9171c9fa124a6604f881a599d"
 libc = "musl"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "73cdd6c19b9de7efaacde52081fe8d33bb4f190bcf804c41bcefd0d5d2f201a9"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.i686-linux-musl.tar.gz"
+    sha256 = "fce6c983360512804fd053656af64a787af3db9746eba2c106f49ea6d60c4aa4"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.i686-linux-musl.tar.gz"
 [[Datamonger]]
 arch = "i686"
-git-tree-sha1 = "d9ea5ed1800fbd235d83f9474d0b293de56f3589"
+git-tree-sha1 = "8a48c93512045fcc4d703cd374f1ce873e252134"
 os = "windows"
 
     [[Datamonger.download]]
-    sha256 = "6f56ee1285a79418ca97c775f42ba40473ae7bc140a12c65badf201c39d55bfd"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.i686-w64-mingw32.tar.gz"
+    sha256 = "63204481481f908ff032ef6a32748a05906b0d72b0d8fe26cc8b020c38320b1b"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.i686-w64-mingw32.tar.gz"
 [[Datamonger]]
 arch = "powerpc64le"
-git-tree-sha1 = "7ba9c4f11a077bc031e891468ed7ecbed480786f"
+git-tree-sha1 = "1a1b30f7fffce8f7877e1e597ecac10d7b41a43d"
 libc = "glibc"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "1e324e061c531d6c82de4373bc190f3c8fcb0c4c958b5cf12b7b7dac76dc7402"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "8b8ebab37c8790e95abb951e122405213b0330b8a0ae872f40db9876cf8f0333"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.powerpc64le-linux-gnu.tar.gz"
 [[Datamonger]]
 arch = "x86_64"
-git-tree-sha1 = "b37533072d80070e0e57a564e386cc489062debb"
+git-tree-sha1 = "a8ebb688e37b06bf60419f7549a00a14a64e629e"
 os = "macos"
 
     [[Datamonger.download]]
-    sha256 = "b6bddefe3f44a155fa2fc50e6dbe8d6d17626acddb034a87ab53dd74cf429a2c"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "752db46ba8faf5e145f8dfc13ec077ba0358ba7468ce5c954231ec531412cb65"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.x86_64-apple-darwin.tar.gz"
 [[Datamonger]]
 arch = "x86_64"
-git-tree-sha1 = "d40a506dcae24010ed0f0a2e00e64bd8e792e260"
+git-tree-sha1 = "3dd5e4d757a321a65d2627f5a5a8a0762acbb365"
 libc = "glibc"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "14796d35f4f94b9b4db7ba12eb5d67cfba4a1aff15f7837cdf64f3f40aeb2c0a"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "3bdb9d2a6aaaee2b9da5101d2d14d2713234a6acf491880c30423b13a2b38399"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.x86_64-linux-gnu.tar.gz"
 [[Datamonger]]
 arch = "x86_64"
-git-tree-sha1 = "49524b16f1a90924d7fb27dedeee221997361ce2"
+git-tree-sha1 = "349e25bb60db4f6972e4955327f785f9cc97349b"
 libc = "musl"
 os = "linux"
 
     [[Datamonger.download]]
-    sha256 = "8f0e17bfeffb9f2e9f5683af91409c954323d4b7690009573652e7e8d126f1c7"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.x86_64-linux-musl.tar.gz"
+    sha256 = "beb8ba8b91e97ad2221e85732690138bf07d755ab3b5d257917a9ab88e28e106"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.x86_64-linux-musl.tar.gz"
 [[Datamonger]]
 arch = "x86_64"
-git-tree-sha1 = "1d5497b1b133b015d0a03891c08b2167fa2753c8"
+git-tree-sha1 = "0b56e6d64bad8c27927f46310974a819de611a3b"
 os = "freebsd"
 
     [[Datamonger.download]]
-    sha256 = "7c780dad28f75191b047777beeaa0c202ba3e544d4310db1b11e7eed4787ffef"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "1a4ae09c1d01e6465d1fd29c614ee8dcd0f5f051dfbf337cc5bd39883bb89fe6"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.x86_64-unknown-freebsd.tar.gz"
 [[Datamonger]]
 arch = "x86_64"
-git-tree-sha1 = "2d92a39ddebddca3ca36a0970047a96dae61f858"
+git-tree-sha1 = "fb330ff2d38dd0a5f3dedc9100a25f7ad7b5ef75"
 os = "windows"
 
     [[Datamonger.download]]
-    sha256 = "e0381088ca3e8e39417b3fa58e715d67351e110c034f7d1dacfe4c2eb1515f17"
-    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.3.1+0/Datamonger.v0.3.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "93f74f090777d3aabe2dc26c1e2588ea321a75ee1dcbd5af6cb3d5fa4914aae9"
+    url = "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.5.0+0/Datamonger.v0.5.0.x86_64-w64-mingw32.tar.gz"
